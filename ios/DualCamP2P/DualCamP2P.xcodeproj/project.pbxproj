@@ -1,0 +1,382 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		51F1C2A3219269746EE29535 /* WebRTC in Frameworks */ = {isa = PBXBuildFile; productRef = 525BA03E7F870C108080C7B5 /* WebRTC */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D10000102F00000100000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D10000012F00000100000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D10000052F00000100000001;
+			remoteInfo = DualCamP2P;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D10000022F00000100000001 /* DualCamP2P.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DualCamP2P.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D10000112F00000100000001 /* DualCamP2PTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.xctest; includeInIndex = 0; path = DualCamP2PTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D10000202F00000100000001 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D10000052F00000100000001 /* DualCamP2P */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D10000032F00000100000001 /* DualCamP2P */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D10000202F00000100000001 /* PBXFileSystemSynchronizedBuildFileExceptionSet */,
+			);
+			path = DualCamP2P;
+			sourceTree = "<group>";
+		};
+		D10000122F00000100000001 /* DualCamP2PTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DualCamP2PTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D10000062F00000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				51F1C2A3219269746EE29535 /* WebRTC in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D10000132F00000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D10000002F00000100000001 = {
+			isa = PBXGroup;
+			children = (
+				D10000032F00000100000001 /* DualCamP2P */,
+				D10000122F00000100000001 /* DualCamP2PTests */,
+				D10000042F00000100000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D10000042F00000100000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D10000022F00000100000001 /* DualCamP2P.app */,
+				D10000112F00000100000001 /* DualCamP2PTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D10000052F00000100000001 /* DualCamP2P */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D10000092F00000100000001 /* Build configuration list for PBXNativeTarget "DualCamP2P" */;
+			buildPhases = (
+				D10000072F00000100000001 /* Sources */,
+				D10000062F00000100000001 /* Frameworks */,
+				D10000082F00000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D10000032F00000100000001 /* DualCamP2P */,
+			);
+			name = DualCamP2P;
+			packageProductDependencies = (
+				525BA03E7F870C108080C7B5 /* WebRTC */,
+			);
+			productName = DualCamP2P;
+			productReference = D10000022F00000100000001 /* DualCamP2P.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D10000142F00000100000001 /* DualCamP2PTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D10000192F00000100000001 /* Build configuration list for PBXNativeTarget "DualCamP2PTests" */;
+			buildPhases = (
+				D10000152F00000100000001 /* Sources */,
+				D10000132F00000100000001 /* Frameworks */,
+				D10000162F00000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D10000172F00000100000001 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D10000122F00000100000001 /* DualCamP2PTests */,
+			);
+			name = DualCamP2PTests;
+			packageProductDependencies = (
+			);
+			productName = DualCamP2PTests;
+			productReference = D10000112F00000100000001 /* DualCamP2PTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D10000012F00000100000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					D10000052F00000100000001 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					D10000142F00000100000001 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = D10000052F00000100000001;
+					};
+				};
+			};
+			buildConfigurationList = D100000A2F00000100000001 /* Build configuration list for PBXProject "DualCamP2P" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D10000002F00000100000001;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				74F6667936231BF95C3BDD58 /* XCRemoteSwiftPackageReference "WebRTC" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D10000042F00000100000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D10000052F00000100000001 /* DualCamP2P */,
+				D10000142F00000100000001 /* DualCamP2PTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D10000082F00000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D10000162F00000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D10000072F00000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D10000152F00000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D10000172F00000100000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D10000052F00000100000001 /* DualCamP2P */;
+			targetProxy = D10000102F00000100000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D100000B2F00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D100000C2F00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		D100000D2F00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DualCamP2P/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hoandesign.DualCamP2P;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D100000E2F00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DualCamP2P/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hoandesign.DualCamP2P;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D100001A2F00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hoandesign.DualCamP2PTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DualCamP2P.app/$(BUNDLE_EXECUTABLE_NAME)";
+			};
+			name = Debug;
+		};
+		D100001B2F00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hoandesign.DualCamP2PTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DualCamP2P.app/$(BUNDLE_EXECUTABLE_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D10000092F00000100000001 /* Build configuration list for PBXNativeTarget "DualCamP2P" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D100000D2F00000100000001 /* Debug */,
+				D100000E2F00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D100000A2F00000100000001 /* Build configuration list for PBXProject "DualCamP2P" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D100000B2F00000100000001 /* Debug */,
+				D100000C2F00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D10000192F00000100000001 /* Build configuration list for PBXNativeTarget "DualCamP2PTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D100001A2F00000100000001 /* Debug */,
+				D100001B2F00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		74F6667936231BF95C3BDD58 /* XCRemoteSwiftPackageReference "WebRTC" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/stasel/WebRTC.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 158.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		525BA03E7F870C108080C7B5 /* WebRTC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 74F6667936231BF95C3BDD58 /* XCRemoteSwiftPackageReference "WebRTC" */;
+			productName = WebRTC;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D10000012F00000100000001 /* Project object */;
+}
